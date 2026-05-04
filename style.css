@@ -1,0 +1,503 @@
+:root {
+    --yasil: #54d154;
+}
+
+header {
+    background: url(img/headerbg.jpg) center/cover;
+    height: 100vh;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+
+}
+
+menu li a {
+    font-size: bold 1em "Proxima Nova";
+    color: #fff;
+    text-transform: capitalize;
+
+}
+
+#search {
+    display: inline-flex;
+    padding: 5px;
+
+}
+
+#search button img {
+    width: 14px;
+}
+
+#search input,
+#search button {
+    border: none;
+    outline: none;
+    background: #ffffffcc;
+    padding: 5px 15px;
+    height: 27px;
+
+}
+
+#search button {
+    border-radius: 0 15px 15px 0;
+}
+
+#search input {
+    border-radius: 15px 0 0 15px;
+}
+
+h1 {
+    font: bold 2em "Montserrat";
+    color: #fff;
+    padding: 40px 0;
+
+
+}
+
+
+.tittle a {
+    font: 1.5em "Proxima Nova";
+    text-transform: uppercase;
+    color: #fff;
+    background-color: #54d154;
+    border-radius: 15px;
+    padding: 2px 10px;
+
+}
+
+.but {
+    margin: 30px;
+}
+
+.but a {
+    background-color: #c1bfbf;
+    font-size: 1em;
+    color: #111111;
+    font-weight: 150;
+    font-family: "Proxima Nova";
+    border-radius: 15px;
+    padding: 5px 10px;
+
+}
+
+.bg-ag {
+    background-color: #fff
+}
+
+.bg-yasil {
+    background-color: var(--yasil)
+}
+
+.bg-boz {
+    background-color: #f1f1f1
+}
+
+h2 {
+    font: 1.3em "Montserrat";
+    letter-spacing: 4px;
+    color: #828181;
+    text-transform: uppercase;
+}
+
+section hr {
+    border: none;
+    width: 43px;
+    height: 2px;
+    background: #818181;
+}
+
+h6 {
+    font: 1em 'Open Sans';
+    color: #b3b3b3;
+}
+
+main section {
+    text-align: center;
+    padding: 36px 0;
+}
+
+.row {
+    padding: 40px 0;
+}
+
+.row article {
+    padding: 20px 25px;
+}
+
+.icon {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 142px;
+    height: 142px;
+    border-radius: 30px;
+    background: #e1f3e1;
+    font-size: 4.6em;
+    color: var(--yasil)
+}
+
+h3 {
+    font: bold 1.5em 'Proxima Nova';
+    color: #818181;
+    padding: 10px 0;
+}
+
+article p {
+    font-size: 15px;
+    color: #828181;
+    font-weight: 100;
+    font-family: "Montserrat";
+    padding: 10px 0 30px 0;
+}
+
+article a {
+    background-color: var(--yasil);
+    border-radius: 15px;
+    padding: 10px;
+    color: white;
+    font-size: 1em;
+}
+
+.bg-yasil h2 {
+    color: #207b20;
+}
+
+.bg-yasil h6 {
+    color: #2b9b2b;
+}
+
+.bg-yasil hr {
+    background: #207b20;
+}
+
+.btn3 {
+    display: inline-flex;
+    padding: 50px 0;
+    color: #2b9b2b;
+}
+
+.bt3 button {
+    height: 33px;
+    border: 1px solid #2b9b2b;
+    padding: 7px 20px;
+    font-size: 1em 'Proxima Nova';
+    color: #2b9b2b;
+}
+
+.btn3 button:first-child {
+    border-radius: 17px 0 0 17px;
+}
+
+.btn3 button:last-child {
+    border-radius: 0 17px 17px 0;
+}
+
+#gallery {
+    display: flex;
+    flex-wrap: wrap;
+
+
+}
+
+#gallery img {
+    width: 100%;
+    height: 50vh;
+    object-fit: cover;
+}
+
+.bg-ag p {
+    font-size: 1em;
+    color: #444444;
+    font-family: "Proxima Nova";
+    padding: 15px 60px;
+}
+
+.log h4 {
+    font-size: 1em;
+    color: #444444;
+    font-family: "Proxima Nova";
+    padding: 5px;
+
+
+}
+
+.log h5 {
+    font-size: 1em;
+    color: #cccccc;
+    font-weight: bold;
+    font-family: "Proxima Nova";
+
+}
+
+.logos i {
+    font-size: 80px;
+    padding: 15px 0;
+}
+
+.logos {
+    padding: 10px;
+}
+
+
+.bg-boz a {
+    font-size: 1.2em;
+    color: #a59d9d;
+    font-family: "Proxima Nova";
+    background-color: #dddcdc;
+    border-radius: 15px;
+    padding: 8px;
+
+}
+
+.team {
+    padding: 25px;
+}
+
+.b1 {
+    padding: 10px;
+
+
+}
+
+.b1 img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 1px solid white;
+}
+
+.b1 h6 {
+    font-size: 1.5em;
+    color: #fff;
+    font-family: "Proxima Nova";
+    padding: 25px 0 10px 0;
+}
+
+.b2 {
+    padding: 10px;
+    background-color: #c6e9c6;
+    border-radius: 10px;
+
+}
+
+.b2 i {
+    font-size: 20px;
+
+}
+
+.bg-yasil a {
+    color: white;
+    background-color: #3eba3e;
+    border-radius: 15px;
+    padding: 15px;
+    font-size: 1.2em;
+    font-weight: 300;
+    font-family: "Proxima Nova";
+    text-transform: uppercase;
+}
+
+.f1 {
+    padding: 15px;
+}
+
+footer {
+    text-align: center;
+}
+
+.b3 {
+    padding: 15px;
+}
+
+.b3 h2,
+.b4 h2,
+.b5 h2 {
+    font-size: 16px;
+    letter-spacing: 3px;
+    color: #ddd;
+    font-weight: 100;
+    font-family: "Montserrat";
+}
+
+.b3 hr,
+.b4 hr,
+.b5 hr {
+    border: none;
+    width: 43px;
+    height: 2px;
+    background: #818181;
+}
+
+.b3 p {
+    font-size: 1em;
+    color: #cccccc;
+    font-family: "Proxima Nova";
+    padding: 10px;
+}
+
+.k11 {
+    padding: 10px;
+    background-color: #e6e7e6;
+    border-radius: 10px;
+
+}
+
+.k11 i {
+    font-size: 20px;
+
+}
+
+.d1 img {
+    width: 150px;
+    height: 150px;
+    float: left;
+
+}
+
+.d1 {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 15px;
+}
+
+
+.d1 p {
+    font-size: 1em;
+    color: #cccccc;
+    font-weight: 100;
+    font-family: "Montserrat";
+    padding: 15px;
+}
+
+.d1 a {
+    font-size: .8em;
+    color: #ffffff;
+    font-weight: 100;
+    font-family: "Montserrat";
+    border-radius: 5px;
+    padding: 10px;
+
+}
+
+.k {
+    background-color: #54d154;
+}
+
+.a {
+    background-color: #54d154;
+}
+
+.m {
+    background-color: #089dea;
+
+}
+
+.n {
+    background-color: #f34d03;
+}
+
+.b5 p {
+    font-size: .9em;
+    color: #cccccc;
+    font-weight: 300;
+    font-family: "Proxima Nova";
+    padding: 20px;
+}
+
+.b5 input {
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    height: 40px;
+    width: 100%;
+    padding: 10px;
+}
+
+footer {
+    background-color: #333333;
+}
+
+.f2 h4 {
+    font-size: 1em;
+    color: #ffffff;
+    font-family: "Proxima Nova";
+    text-align: center;
+}
+
+
+.cont button {
+    background-color: #2b9b2b;
+    border-radius: 5px;
+    color: white;
+    padding: 10px;
+    margin: 5px;
+}
+
+@media only screen and (min-width: 768px) {
+
+    nav {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    menu {
+        display: flex;
+        order: -1;
+
+    }
+
+    menu li {
+        padding: 5px 10px;
+    }
+
+    menu li a.active,
+    menu li a:hover {
+        border-top: 5px solid var(--yasil);
+    }
+
+    h1 {
+        font-size: 3.4em
+    }
+
+    .row {
+        display: flex;
+    }
+
+    .btn3 button.active,
+    .btn3 button:hover {
+        background: #2b9b2b;
+        color: #fff;
+    }
+
+    #gallery {
+        justify-content: center;
+        max-width: 900px;
+        margin: auto
+    }
+
+    #gallery img {
+        width: 160px;
+        height: 160px;
+    }
+
+    .team {
+        display: flex;
+        justify-content: space-between;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
